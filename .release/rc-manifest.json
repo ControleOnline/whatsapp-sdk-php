@@ -1,20 +1,15 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "rc": 1,
-  "branch": "rc/1.0.2-rc.1",
-  "baseMaster": "b3259c76d94036e60e6177e257fdb7f5516e1acb",
-  "baseTag": "v1.0.1",
+  "branch": "rc/1.0.3-rc.1",
+  "baseMaster": "c13e8ea1fcf9554458dd2760b105f1fe1b1686d1",
+  "baseTag": "v1.0.2",
   "tasks": [
-    1761
+    1828
   ],
   "taskRepository": "ControleOnline/app-community",
   "frozen": true,
   "repositories": {
-    "ControleOnline/whatsapp-sdk-php": "323c47d8033ec0864bbfc99f0d04139fb238066f"
-  },
-  "sources": {
-    "versão de produção v1.0.1": "e393e1a2586c50d132faa0ee45beb6a1023707bd",
-    "staging": "2d756505e3d826c94c7550b3d283a0267c86da6f",
-    "dev": "e393e1a2586c50d132faa0ee45beb6a1023707bd"
+    "ControleOnline/whatsapp-sdk-php": "338db5e1c9d3ed9b2e1d47e4096c31c64dad6486"
   }
 }
