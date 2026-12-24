@@ -1,15 +1,21 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "rc": 1,
-  "branch": "rc/1.0.3-rc.1",
-  "baseMaster": "c13e8ea1fcf9554458dd2760b105f1fe1b1686d1",
-  "baseTag": "v1.0.2",
+  "branch": "rc/1.0.4-rc.1",
+  "baseMaster": "400ea443ac950f6608b5dc2f31fb41ceb832f32d",
+  "baseTag": "v1.0.3",
   "tasks": [
-    1828
+    10
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/whatsapp-sdk-php",
   "frozen": true,
   "repositories": {
-    "ControleOnline/whatsapp-sdk-php": "338db5e1c9d3ed9b2e1d47e4096c31c64dad6486"
+    "ControleOnline/whatsapp-sdk-php": "cfe95c7c062290899e4bb962c4cf2db672af6489"
+  },
+  "sources": {
+    "task-10": "e6cfa17a88ac47123e5777c174ff901f6cc3c3f7"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
   }
 }
